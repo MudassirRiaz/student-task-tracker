@@ -34,6 +34,10 @@ h2 { margin: 0; font-size: 1.25rem; }
 .task-list { display: grid; gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
 .task-item { display: flex; align-items: center; min-height: 62px; padding: 16px; border: 1px solid #edf0f5; border-radius: 12px; background: #fbfcff; }
 .task-text { line-height: 1.45; }
+.priority { flex: 0 0 auto; margin-left: auto; padding: 6px 10px; border-radius: 999px; font-size: .75rem; font-weight: 800; }
+.priority-high { color: #b42318; background: #fee4e2; }
+.priority-medium { color: #975a00; background: #fff0c2; }
+.priority-low { color: #067647; background: #d1fadf; }
 footer { margin-top: 22px; color: #7a8498; font-size: .875rem; text-align: center; }
 
 @media (max-width: 480px) {
